@@ -1,7 +1,7 @@
 import { useState, useRef, useEffect } from 'react'
 
 // ⚠️ Add your Gemini API key here
-const GEMINI_API_KEY = 'YOUR_GEMINI_API_KEY'
+const GEMINI_API_KEY = 'AIzaSyC32sVU_wGZ6_Zrgvnhi2BLjxgX24i1ujg'
 const GEMINI_URL = `https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent?key=${GEMINI_API_KEY}`
 
 const SYSTEM_CONTEXT = `You are a helpful assistant for a Student Management System. You help users manage students, marks, departments, and academic progress. Keep answers short, friendly, and helpful. If asked who you are, say you are the Student MS Assistant.`
